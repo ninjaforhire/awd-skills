@@ -1,0 +1,25 @@
+{
+  "name": "awd-skills",
+  "description": "Public agent skills from andrewwebber.dev",
+  "owner": {
+    "name": "Andrew Webber",
+    "url": "https://andrewwebber.dev"
+  },
+  "plugins": [
+    {
+      "name": "ccupdate",
+      "description": "Update Claude Code, then walk every release since your last review as an interactive adoption session",
+      "version": "1.0.0",
+      "author": { "name": "Andrew Webber", "url": "https://andrewwebber.dev" },
+      "homepage": "https://andrewwebber.dev/skills/ccupdate",
+      "repository": "https://github.com/ninjaforhire/awd-skills",
+      "license": "MIT",
+      "keywords": ["claude-code", "changelog", "updates", "adoption"],
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/ninjaforhire/awd-skills/raw/main/dist/ccupdate-v1.0.0.zip",
+        "sha256": "8dc3cdf35e308b274b0bb4d1150ebca2633753bc2d18ee8dc4afc567c10b46b2"
+      }
+    }
+  ]
+}
